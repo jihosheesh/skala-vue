@@ -1,6 +1,6 @@
 # skala-vue
 
-SKALA 판교 1반 Vue.js Composition API 실습 프로젝트입니다. 4일간 배운 내용(Props/Emits/Slot → Vue Router → Pinia → Axios/UI 라이브러리/배포)을 하나의 날씨 대시보드에 순서대로 이어 붙이면서, 각 단원에서 배운 개념을 실제로 어떻게 적용했고 왜 그렇게 구현했는지를 이 문서에 정리했습니다.
+SKALA Vue.js Composition API 실습 프로젝트입니다. 4일간 배운 내용(Props/Emits/Slot → Vue Router → Pinia → Axios/UI 라이브러리/배포)을 하나의 날씨 대시보드에 순서대로 이어 붙이면서, 각 단원에서 배운 개념을 실제로 어떻게 적용했고 왜 그렇게 구현했는지를 이 문서에 정리했습니다.
 
 ## 실행 방법
 
